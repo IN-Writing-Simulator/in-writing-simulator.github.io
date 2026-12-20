@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pre-Intermediate Level Check – Teacher</title><style>:root{--bg:#F7F7F4;--card:#FFFFFF;--ink:#111111;--mute:#6B6B66;--line:#E6E5DF;--p:#FFC400;--p2:#FFAE00;--pd:#9A6B00;--ok:#16A361;--bad:#E0484F;--warn:#FFAE00;--soft:#FFF6D1;--shadow:0 6px 22px rgba(0,0,0,.06);--i:#FFF0B3;--b:#E4F6EA;--c:#FFF0DC;--r:18px}
+html[data-theme=dark]{--bg:#0B0B0B;--card:#161616;--ink:#F5F5F0;--mute:#A3A39B;--line:#2C2C2C;--p:#FFC400;--p2:#FFAE00;--pd:#FFC400;--soft:#2A2410;--shadow:0 6px 24px rgba(0,0,0,.45);--i:#3A3010;--b:#14301F;--c:#33270F}
+@media (prefers-color-scheme:dark){html[data-theme=auto]{--bg:#0f1220;--card:#181c30;--ink:#eef0fb;--mute:#9aa3c4;--line:#2a3050;--p:#8b8bff;--p2:#b18cff;--pd:#a5a5ff;--soft:#222850;--shadow:0 6px 24px rgba(0,0,0,.35);--i:#1c2750;--b:#173323;--c:#3b2c14}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding-bottom:78px}
+a{color:var(--pd)}
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px;padding:8px 12px}
+.logo{font-weight:800;font-size:15px;display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);min-width:0}
+.logo b{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;flex:none}
+.logo span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sp{flex:1}.stat{display:flex;gap:6px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;background:var(--soft);font-weight:700;font-size:13px;white-space:nowrap}
+.ib{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:6px 9px;font:inherit;cursor:pointer;font-size:14px}
+.ib.on{background:var(--p);color:#fff;border-color:var(--p)}
+main{max-width:920px;margin:0 auto;padding:14px}
+.fade{animation:fd .25s ease}@keyframes fd{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.hero{background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;border-radius:var(--r);padding:20px;margin-bottom:14px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.12)}
+.hero h1{margin:0 0 6px;font-size:24px}.hero p{margin:0 0 12px;opacity:.95}
+.hero .btn{background:#fff;color:var(--pd)}.hero .btn.sec{background:rgba(255,255,255,.18);color:#fff;border:0}
+.xpbar{height:10px;background:rgba(255,255,255,.28);border-radius:99px;overflow:hidden;margin:6px 0}.xpbar i{display:block;height:100%;background:#fff;border-radius:99px;transition:width .6s}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:0 0 14px;box-shadow:var(--shadow)}
+h1{font-size:25px;margin:4px 0 10px;line-height:1.25}h2{font-size:19px;margin:0 0 8px}h3{font-size:16px;margin:14px 0 6px}
+.mute{color:var(--mute);font-size:14px}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.tile{display:flex;gap:12px;align-items:center;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);text-decoration:none;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+.tile:hover{transform:translateY(-2px);border-color:var(--p)}.tile .tt{font-weight:700;line-height:1.3}.tile small{display:block;color:var(--mute)}
+.ico{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:var(--soft);flex:none}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:12px;border:0;background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;margin:4px 6px 4px 0}
+.btn.sec{background:transparent;color:var(--ink);border:1px solid var(--line)}.btn.sm{padding:6px 12px;font-size:14px}.btn:disabled{opacity:.5}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{padding:2px 10px;border-radius:99px;font-size:12px;font-weight:700;background:var(--soft)}.chip.ok{background:#d9f4e5;color:#0d7a46}.chip.warn{background:#fff0cf;color:#8a5a00}
+html[data-theme=dark] .chip.ok{background:#14452c;color:#7be5ae}
+.ring{width:44px;height:44px;flex:none}.ring text{font:700 11px system-ui;fill:var(--ink)}
+.forms{background:var(--soft);border-radius:12px;padding:10px 12px;font-weight:700;margin:10px 0;border-left:4px solid var(--p)}
+table{width:100%;border-collapse:collapse}th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:15px}th{color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.en{font-weight:700}.wrong{color:var(--bad);text-decoration:line-through}.right{color:var(--ok);font-weight:700}
+.tip{border-left:4px solid var(--warn);background:var(--soft);padding:10px 14px;border-radius:10px;margin:12px 0}
+.spk{border:0;background:var(--soft);border-radius:50%;width:28px;height:28px;cursor:pointer;margin-left:6px;font-size:13px;vertical-align:middle}
+.q{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}.q:last-child{border:0}
+.q.ok{background:linear-gradient(90deg,rgba(22,163,97,.10),transparent)}.q.bad{background:linear-gradient(90deg,rgba(224,72,79,.10),transparent)}
+.qn{width:28px;height:28px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:13px;flex:none}
+.qb{flex:1;min-width:0}.qt{margin:0 0 8px;font-weight:600;line-height:1.9}
+input.blank{border:0;border-bottom:2px solid var(--p);background:var(--soft);color:var(--ink);font:inherit;padding:2px 8px;border-radius:8px 8px 0 0;margin:0 3px;min-width:7ch;max-width:100%}
+input.blank:focus{outline:none;background:var(--i)}
+.opt{display:flex;gap:10px;align-items:center;padding:10px 12px;border:2px solid var(--line);border-radius:12px;margin:6px 0;cursor:pointer;transition:border-color .15s,background .15s}
+.opt:hover{border-color:var(--p)}.opt input{accent-color:var(--p);width:18px;height:18px}.opt.right{border-color:var(--ok);background:rgba(22,163,97,.12)}.opt.bad{border-color:var(--bad);background:rgba(224,72,79,.12)}
+.res{margin-top:6px;font-size:14px}.ok{color:var(--ok)}.bad{color:var(--bad)}
+.prog{height:10px;background:var(--line);border-radius:99px;overflow:hidden}.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--p),var(--p2));border-radius:99px;transition:width .4s}
+.seg{border-left:5px solid var(--p);padding:10px 14px;border-radius:10px;margin:10px 0}.seg.i{background:var(--i);border-color:#5b8def}.seg.b{background:var(--b);border-color:#34a763}.seg.d{background:var(--c);border-color:#e59a2f}.seg.c{background:var(--soft);border-color:var(--p2)}
+.seg .lab{display:block;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+mark{background:#ffe9a0;color:#222;border-radius:4px;padding:0 3px}
+textarea.es{width:100%;min-height:280px;padding:14px;border:2px solid var(--line);border-radius:14px;font:16px/1.6 system-ui,sans-serif;background:var(--bg);color:var(--ink);resize:vertical}
+textarea.es:focus,input.ti:focus{outline:none;border-color:var(--p)}
+input.ti{width:100%;padding:10px 12px;border:2px solid var(--line);border-radius:12px;font:inherit;background:var(--bg);color:var(--ink)}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px}
+.tabs a{white-space:nowrap;padding:8px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}
+.tabs a.on{background:var(--p);color:#fff;border-color:var(--p)}
+details{border:1px solid var(--line);border-radius:14px;background:var(--card);margin:0 0 10px;box-shadow:var(--shadow)}
+details>summary{cursor:pointer;padding:13px 16px;font-weight:700;list-style:none}details>summary::-webkit-details-marker{display:none}
+details>summary:after{content:"▸";float:right;color:var(--mute)}details[open]>summary:after{content:"▾"}details>.in{padding:0 16px 16px}
+.topic-btn{display:block;width:100%;text-align:left;padding:12px 14px;margin:8px 0;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.topic-btn.on{border-color:var(--p);background:var(--soft)}
+.flash{min-height:200px;border-radius:22px;background:linear-gradient(135deg,var(--soft),var(--card));border:2px solid var(--line);display:grid;place-items:center;text-align:center;padding:24px;cursor:pointer;font-size:26px;font-weight:800;box-shadow:var(--shadow);user-select:none}
+.flash small{display:block;font-size:13px;font-weight:600;color:var(--mute);margin-top:10px}
+.score{font-size:46px;font-weight:900;background:linear-gradient(135deg,var(--p),var(--p2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.bars{display:flex;gap:6px;align-items:flex-end;height:90px;margin-top:8px}.bars i{flex:1;background:linear-gradient(180deg,var(--p2),var(--p));border-radius:6px 6px 0 0;min-height:4px;position:relative}
+.bars i span{position:absolute;top:-16px;left:0;right:0;text-align:center;font-size:11px;font-style:normal;color:var(--mute)}
+.badges{display:flex;gap:10px;flex-wrap:wrap}.bdg{width:64px;text-align:center;font-size:11px;color:var(--mute)}.bdg b{display:grid;place-items:center;width:50px;height:50px;margin:0 auto 4px;border-radius:16px;background:var(--soft);font-size:24px;filter:grayscale(1);opacity:.45}.bdg.on b{filter:none;opacity:1;background:linear-gradient(135deg,#ffe9a0,#ffc2e0)}
+nav.bottom{position:fixed;left:0;right:0;bottom:0;z-index:30;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+nav.bottom a{flex:1;text-align:center;text-decoration:none;color:var(--mute);font-size:11px;font-weight:700;padding:4px 2px;border-radius:12px}
+nav.bottom a span{display:block;font-size:21px;line-height:1.2}nav.bottom a.on{color:var(--p)}nav.bottom a.on span{transform:scale(1.15)}
+#toast{position:fixed;left:50%;top:70px;transform:translateX(-50%) translateY(-20px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-weight:700;opacity:0;pointer-events:none;transition:.3s;z-index:60;max-width:92%;text-align:center}
+#toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.conf{position:fixed;top:-20px;z-index:70;font-size:22px;animation:fall 1.6s linear forwards;pointer-events:none}@keyframes fall{to{transform:translateY(105vh) rotate(360deg);opacity:.8}}
+.fb{border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:12px;background:var(--bg)}
+.pb{background:var(--line);border-radius:6px;height:10px;width:120px;overflow:hidden;display:inline-block;vertical-align:middle}.pb i{display:block;height:100%}
+.scrollx{overflow-x:auto}.big{font-size:19px}
+@media print{header.top,nav.bottom,.noprint,.tabs{display:none!important}body{background:#fff;color:#000;padding:0}.card{box-shadow:none;border:1px solid #ccc;page-break-inside:avoid}}
+@media (min-width:760px){nav.bottom{max-width:520px;left:50%;transform:translateX(-50%);bottom:12px;border-radius:20px;border:1px solid var(--line);box-shadow:var(--shadow)}}
+
+#root{max-width:860px;margin:0 auto;padding:12px}
+#ov{position:fixed;inset:0;background:var(--bg);z-index:10000;display:none;align-items:center;justify-content:center;padding:16px}
+#bk{position:fixed;inset:0;background:#000;z-index:10003;display:none}
+#wm{position:fixed;inset:0;z-index:9999;pointer-events:none;display:none;background-repeat:repeat}
+#bar{position:sticky;top:0;z-index:50;display:flex;gap:8px;padding:8px 0;background:var(--bg)}
+.warnb{position:fixed;top:12px;left:50%;transform:translateX(-50%);background:#a11;color:#fff;padding:8px 14px;border-radius:99px;z-index:10001;font-weight:700}
+body.testing *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+body.testing input,body.testing textarea{-webkit-user-select:text;user-select:text}
+.desc{white-space:pre-wrap;background:var(--soft);border-radius:12px;padding:10px 12px}
+textarea.code{width:100%;min-height:90px;font:12px/1.4 ui-monospace,Menlo,monospace;border:2px solid var(--line);border-radius:12px;padding:8px;background:var(--bg);color:var(--ink)}
+@media print{body *{display:none!important}}
+body{padding-bottom:20px}
+
+body{padding:14px}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:14px}.kpi{border:1px solid var(--line);border-radius:14px;padding:10px;background:var(--card)}.kpi b{display:block;font-size:26px}
+button.sec{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:4px 10px;cursor:pointer;margin:0 4px}
+.tag{font-size:12px;color:var(--mute)}.wr{display:inline-block;margin:2px 6px 2px 0;padding:2px 8px;border:1px solid var(--line);border-radius:8px;font-size:13px}
+textarea#inp{width:100%;min-height:120px;padding:10px;border:2px solid var(--line);border-radius:12px;font:13px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink)}
+#an,#cl{padding:10px 16px;border-radius:12px;border:0;background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;font:inherit;font-weight:700;cursor:pointer;margin:6px 6px 0 0}#cl{background:transparent;color:var(--ink);border:1px solid var(--line)}
+@media print{body *{display:inline!important}}
+
+body{border-top:5px solid var(--p);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.btn{background:var(--p)!important;color:#111!important;box-shadow:0 6px 16px -8px rgba(255,174,0,.8)}
+.btn.sec{background:transparent!important;color:var(--ink)!important;border:1px solid var(--line)!important;box-shadow:none}
+.ib.on{background:var(--p)!important;color:#111!important;border-color:var(--p)!important}
+.qn{background:var(--p);color:#111}
+.score{background:none!important;-webkit-text-fill-color:var(--ink);color:var(--ink)!important}
+.score:after{content:"";display:block;width:64px;height:6px;border-radius:3px;background:var(--p);margin:6px auto 0}
+.pill{background:var(--soft);color:var(--ink)}
+.opt:has(input:checked){border-color:var(--p);background:var(--soft)}
+.topic-btn.on{border-color:var(--p)!important;background:var(--soft)!important}
+.ti:focus,.es:focus,.blank:focus{outline:none;border-color:var(--p)}
+.in-brand{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.in-brand b{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--p);color:#111;font:900 15px Inter,system-ui,sans-serif;letter-spacing:-.5px}
+.in-brand span{font-weight:800;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+#an{color:#111!important}</style></head><body><div style="max-width:1000px;margin:0 auto"><div class="card" id="liveCard"><h2 style="margin:0 0 6px">🔴 Live monitor</h2>
+<p class="mute" style="margin:0 0 10px">Watch the test while students are writing it. Results also arrive here automatically – no codes needed. Uses your Apps Script (the same PIN).</p>
+<div class="row"><input id="lvPin" type="password" placeholder="PIN" style="max-width:140px;padding:9px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit">
+<select id="lvH" style="padding:9px 10px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit"><option value="3">Last 3 hours</option><option value="12" selected>Last 12 hours</option><option value="48">Last 2 days</option></select>
+<button id="lvGo" style="padding:10px 16px;border-radius:12px;border:0;background:var(--p);color:#111;font:inherit;font-weight:800;cursor:pointer">▶ Start watching</button>
+<button id="lvLoad" style="padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-weight:700;cursor:pointer" disabled>⬇ Load all results into analysis</button>
+<span class="mute" id="lvMsg"></span></div>
+<div id="lvSum" class="row" style="margin:12px 0 6px;gap:8px"></div><div id="lvTab" style="overflow-x:auto"></div></div><div class="card"><h1>Pre-Intermediate Level Check: teacher dashboard</h1><p class="mute">Paste the result codes (starting with ET1) the students send you, then press Analyze. Nothing leaves your computer. Codes are decoded in your browser (needs a recent Chrome, Edge or Safari).</p><textarea id="inp" placeholder="ET1z...."></textarea><button id="an">Analyze</button><button id="cl">Clear</button> <span class="mute" id="msg"></span></div><div class="card"><h2>Auto-send setup (optional)</h2><p class="mute">Make results arrive in your Telegram by themselves. 1) In Telegram open <b>@BotFather</b>, send /newbot, and copy the token. 2) Open your new bot and press Start. 3) Open <b>@userinfobot</b> to get your numeric id. 4) Fill in the three fields and press Create. Send students the generated link. <b>Note:</b> the token is inside the link, so use a bot made only for this test and revoke it afterwards (/revoke in BotFather).</p><input class="ti" id="tgt" placeholder="Bot token, like 123456:ABC-DEF..." style="margin-bottom:6px"><input class="ti" id="tgc" placeholder="Your Telegram id, like 123456789" style="margin-bottom:6px"><input class="ti" id="tgu" placeholder="Link of the student test page, like https://yourname.github.io/quiz/PreInt_Level_Check.html" style="margin-bottom:6px"><button id="tgb">Create student link</button><button id="tgx">Send test message</button><div id="tgo" style="margin-top:8px;word-break:break-all"></div></div><div id="out"></div></div><script>
+const META={"items":{"t1_01":{"x":"t1","q":"Listen! Someone ______ (sing) in the next room.","a":"is singing / 's singing"},"t1_02":{"x":"t1","q":"My father ______ (work) in a bank. He is a manager.","a":"works"},"t1_03":{"x":"t1","q":"We ______ (not/watch) TV now. We are doing our homework.","a":"aren't watching / are not watching / 're not watching"},"t1_04":{"x":"t1","q":"How often ______ you ______ (go) to the gym?","a":"do · go"},"t1_05":{"x":"t1","q":"Water ______ (boil) at 100 degrees.","a":"boils"},"t1_06":{"x":"t1","q":"Be quiet! The baby ______ (sleep).","a":"is sleeping / 's sleeping"},"t1_07":{"x":"t1","q":"She usually ______ (walk) to school, but today she ______ (take) a taxi.","a":"walks · is taking / 's taking"},"t1_08":{"x":"t1","q":"I ______ (not/understand) this word. What does it mean?","a":"don't understand / do not understand"},"t1_09":{"x":"t1","q":"Look at those clouds! It ______ (get) dark.","a":"is getting / 's getting"},"t1_10":{"x":"t1","q":"My sister ______ (study) a lot this month because she has an exam soon.","a":"is studying / 's studying"},"t1_11":{"x":"t1","q":"Tom never ______ (eat) meat. He is a vegetarian.","a":"eats"},"t1_12":{"x":"t1","q":"What ______ you ______ (do) at the moment?","a":"are · doing"},"t2_01":{"x":"t2","q":"I ______ my homework right now, so I can't talk.","a":"am doing"},"t2_02":{"x":"t2","q":"Ali ______ football every Saturday.","a":"plays"},"t2_03":{"x":"t2","q":"This soup ______ delicious!","a":"tastes"},"t2_04":{"x":"t2","q":"I ______ what you mean.","a":"know"},"t2_05":{"x":"t2","q":"Why ______ a coat? It's very hot today!","a":"are you wearing"},"t2_06":{"x":"t2","q":"Every morning she ______ up at 7 o'clock.","a":"gets"},"t2_07":{"x":"t2","q":"Hurry up! Everybody ______ for you.","a":"is waiting"},"t2_08":{"x":"t2","q":"He ______ coffee. He prefers tea.","a":"doesn't like"},"t2_09":{"x":"t2","q":"Look! The children ______ in the snow.","a":"are playing"},"t2_10":{"x":"t2","q":"My mum ______ dinner at the moment.","a":"is cooking"},"t3_01":{"x":"t3","q":"The woman ______ lives next door is a doctor.","a":"who / that"},"t3_02":{"x":"t3","q":"This is the café ______ we first met.","a":"where"},"t3_03":{"x":"t3","q":"I lost the book ______ you gave me.","a":"which / that"},"t3_04":{"x":"t3","q":"Do you know the boy ______ is talking to Malika?","a":"who / that"},"t3_05":{"x":"t3","q":"Samarkand is the city ______ my grandparents live.","a":"where"},"t3_06":{"x":"t3","q":"The phone ______ I bought last week is already broken.","a":"which / that"},"t3_07":{"x":"t3","q":"A chef is a person ______ cooks food in a restaurant.","a":"who / that"},"t3_08":{"x":"t3","q":"That's the school ______ I studied for ten years.","a":"where"},"t3_09":{"x":"t3","q":"The film ______ we watched yesterday was boring.","a":"which / that"},"t3_10":{"x":"t3","q":"Is this the bus ______ goes to the city centre?","a":"which / that"},"t3_11":{"x":"t3","q":"I have a friend ______ speaks four languages.","a":"who / that"},"t3_12":{"x":"t3","q":"The hospital ______ I was born is near the river.","a":"where"},"t4_01":{"x":"t4","q":"I ______ (watch) TV when the phone ______ (ring).","a":"was watching · rang"},"t4_02":{"x":"t4","q":"While we ______ (walk) in the park, it ______ (start) to rain.","a":"were walking · started"},"t4_03":{"x":"t4","q":"Yesterday I ______ (buy) a new jacket.","a":"bought"},"t4_04":{"x":"t4","q":"At 8 o'clock last night, she ______ (do) her homework.","a":"was doing"},"t4_05":{"x":"t4","q":"They ______ (not/go) to school last Monday.","a":"didn't go / did not go"},"t4_06":{"x":"t4","q":"When I ______ (arrive), my friends ______ (play) football.","a":"arrived · were playing"},"t4_07":{"x":"t4","q":"______ you ______ (see) the match last night?","a":"did · see"},"t4_08":{"x":"t4","q":"He ______ (fall) off his bike while he ______ (ride) home.","a":"fell · was riding"},"t4_09":{"x":"t4","q":"What ______ you ______ (do) at 10 pm yesterday?","a":"were · doing"},"t4_10":{"x":"t4","q":"My grandfather ______ (live) in Bukhara when he was young.","a":"lived"},"t4_11":{"x":"t4","q":"The children ______ (sleep) when their parents ______ (come) home.","a":"were sleeping · came"},"t4_12":{"x":"t4","q":"We ______ (not/hear) the doorbell because the music ______ (be) too loud.","a":"didn't hear / did not hear · was"},"t5_01":{"x":"t5","q":"I ______ my keys while I was running.","a":"lost"},"t5_02":{"x":"t5","q":"What were you doing when the lights ______ off?","a":"went"},"t5_03":{"x":"t5","q":"She ______ a shower when someone knocked at the door.","a":"was having"},"t5_04":{"x":"t5","q":"______ you at home yesterday evening?","a":"Were"},"t5_05":{"x":"t5","q":"We met our teacher ______ we were shopping.","a":"while"},"t5_06":{"x":"t5","q":"I ______ him at the party last Saturday.","a":"saw"},"t5_07":{"x":"t5","q":"They ______ dinner at 7 pm yesterday, so they didn't answer the phone.","a":"were having"},"t5_08":{"x":"t5","q":"How ______ you break your arm?","a":"did"},"t5_09":{"x":"t5","q":"While she was reading, her brother ______ video games.","a":"was playing"},"t5_10":{"x":"t5","q":"It ______ when we left the house, so we took an umbrella.","a":"was raining"},"t6_01":{"x":"t6","q":"True or False? The writer started living healthily by joining a gym.","a":"False"},"t6_02":{"x":"t6","q":"True or False? At university, the writer ate junk food because it was fast and cheap.","a":"True"},"t6_03":{"x":"t6","q":"True or False? Walking every morning was easy for the writer from the first day.","a":"False"},"t6_04":{"x":"t6","q":"True or False? After a few weeks of walking, the writer slept better.","a":"True"},"t6_05":{"x":"t6","q":"True or False? Now the writer never eats unhealthy food.","a":"False"},"t6_06":{"x":"t6","q":"Why did the writer decide to change his life?","a":"He felt sick one day."},"t6_07":{"x":"t6","q":"What did the writer start doing instead of buying pastries and coffee?","a":"Preparing his own breakfast"},"t6_08":{"x":"t6","q":"What did the fitness app do?","a":"It recorded his daily steps."},"t6_09":{"x":"t6","q":"Walking with a friend was good for…","a":"both their bodies and their mental health."},"t6_10":{"x":"t6","q":"What is the main idea of the text?","a":"Good health comes from balance and small steps."}},"ex":[{"id":"t1","title":"Task 1"},{"id":"t2","title":"Task 2"},{"id":"t3","title":"Task 3"},{"id":"t4","title":"Task 4"},{"id":"t5","title":"Task 5"},{"id":"t6","title":"Task 6"}],"per":5,"wmin":120,"topics":["Many people dream of being famous.","Many teenagers spend several hours on social media every day.","Some young people go to study abroad after school.","More and more people work from home.","Many families keep a pet at home.","Some students have a part-time job while they are studying.","Many people prefer shopping online.","Many young people want to live in a big city.","Many students use AI tools like ChatGPT to help them study.","Many people travel abroad on holiday.","Some parents give their children a smartphone at a young age.","Many people learn languages with mobile apps instead of going to a course."]};
+function norm(s){s=String(s).toLowerCase().replace(/[\u2018\u2019\u02bc`\u00b4]/g,"'").replace(/\s+/g," ").trim().replace(/[.!?]+$/,"").trim();s=s.replace(/\bcannot\b/g,"can't").replace(/\bwill not\b/g,"won't").replace(/\b(did|does|do|is|are|was|were|has|have|had|should|could|would|can|must) not\b/g,"$1n't");return s}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+const $=id=>document.getElementById(id);
+async function dec(c){const m=c.match(/^ET1([zu])\.(.+)$/);let s=m[2].replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";const bin=atob(s);const bytes=Uint8Array.from(bin,ch=>ch.charCodeAt(0));
+ if(m[1]==="z"){const ds=new DecompressionStream("deflate");const w=ds.writable.getWriter();w.write(bytes);w.close();const buf=await new Response(ds.readable).arrayBuffer();return JSON.parse(new TextDecoder().decode(buf))}
+ return JSON.parse(new TextDecoder().decode(bytes))}
+let raw=[],ov=new Set(),wl=[];
+const REASON={"tab/app switched":"switched tab/app","window lost focus":"lost focus","left full screen":"left full screen","screenshot key":"screenshot key","devtools key":"devtools key","print":"print","reload":"reload/close","devtools open":"devtools open","copy/paste attempt":"copy/paste attempt"};
+async function analyze(){
+ const txt=$("inp").value;const found=txt.match(/ET1[zu]\.[A-Za-z0-9_-]+/g)||[];const seen=new Set();raw=[];let bad=0,dup=0;
+ for(const c of found){if(seen.has(c)){dup++;continue}seen.add(c);try{raw.push(await dec(c))}catch(e){bad++}}
+ $("msg").textContent=raw.length+" result(s)"+(dup?", "+dup+" duplicate(s) ignored":"")+(bad?", "+bad+" unreadable":"");ov=new Set();render()}
+function compute(){
+ const ex=META.ex;
+ const st=raw.map(p=>{const it=p.c?p.c.split(",").map(x=>{const [id,ok]=x.split(":");const w=p.w&&p.w[id];return{id:id,ok:ok==="1"||(w&&ov.has(id+"|"+norm(w))),w:w}}):[];
+  const per=ex.map(e=>it.filter(x=>x.id.startsWith(e.id+"_")&&x.ok).length);const cnt=ex.map(e=>it.filter(x=>x.id.startsWith(e.id+"_")).length);
+  return{p:p,it:it,per:per,cnt:cnt,total:per.reduce((a,b)=>a+b,0),max:cnt.reduce((a,b)=>a+b,0)}});
+ wl=[];const rows={};
+ st.forEach(s=>s.it.forEach(x=>{const r=rows[x.id]||(rows[x.id]={id:x.id,n:0,ok:0,w:new Map()});r.n++;if(x.ok)r.ok++;else if(x.w){const k=norm(x.w);if(!r.w.has(k))r.w.set(k,{id:x.id,text:x.w,key:k,n:0,gid:wl.length});r.w.get(k).n++}}));
+ Object.values(rows).forEach(r=>r.w.forEach(w=>{w.gid=wl.length;wl.push(w)}));
+ return{st:st,rows:Object.values(rows)}}
+function bar(p){const c=p>=75?"var(--ok)":p>=50?"var(--warn)":"var(--bad)";return `<span class="pb"><i style="width:${p}%;background:${c}"></i></span> <b>${p}%</b>`}
+function render(){
+ if(!raw.length){$("out").innerHTML="";return}
+ const {st,rows}=compute();const n=st.length;
+ const avg=Math.round(st.reduce((a,s)=>a+(s.max?s.total/s.max:0),0)/n*100);
+ const flagged=st.filter(s=>(s.p.f&&(s.p.f.vi.length||s.p.f.lk||s.p.f.wa||s.p.f.bk))).length;
+ let h=`<div class="kpis"><div class="kpi"><span class="mute">Students</span><b>${n}</b></div><div class="kpi"><span class="mute">Average</span><b>${avg}%</b></div><div class="kpi"><span class="mute">Flagged</span><b style="color:${flagged?"var(--bad)":"var(--ok)"}">${flagged}</b></div></div>`;
+ h+=`<div class="card"><h2>Students</h2><button class="sec" id="csv">Download CSV</button><div class="scroll"><table><tr><th>Name</th><th>Score</th>${META.ex.map((e,i)=>`<th>${e.title.replace("Task ","T")}</th>`).join("")}<th>Writing</th><th>Integrity</th></tr>`;
+ st.slice().sort((a,b)=>b.total-a.total).forEach(s=>{const f=s.p.f||{vi:[]};const e=s.p.e;const wsum=e?e.s.reduce((a,b)=>a+b,0):null;
+  const flags=[];if(f.lk)flags.push("🔒 LOCKED");if(f.vi.length)flags.push("⚠ "+f.vi.length+" violation(s): "+f.vi.map(v=>REASON[v.r]||v.r).join(", "));if(f.wa)flags.push(f.wa+" copy/paste attempt(s)");if(f.bk)flags.push(f.bk+" bulk insert(s) in essay");if(f.tu)flags.push("time up");
+  h+=`<tr><td>${esc(s.p.n)}<div class="tag">${esc(s.p.g||"")} · attempt ${f.at||1} · ${Math.round((f.ms||0)/60000)} min</div></td><td><b>${s.total}/${s.max}</b></td>${s.per.map((x,i)=>`<td>${x}/${s.cnt[i]}</td>`).join("")}<td>${wsum===null?"-":wsum+"/25"}</td><td style="color:${flags.length?"var(--bad)":"var(--ok)"}">${flags.length?flags.join("<br>"):"✓ clean"}</td></tr>`;
+  if(e)h+=`<tr><td colspan="${META.ex.length+4}"><details><summary>Essay: ${esc(META.topics[e.t])} (${e.wc} words; G${e.s[0]} V${e.s[1]} O${e.s[2]} T${e.s[3]} W${e.s[4]})</summary><div style="white-space:pre-wrap;margin-top:6px">${esc(e.x)}</div></details></td></tr>`});
+ h+=`</table></div></div>`;
+ h+=`<div class="card"><h2>Questions (hardest first)</h2><p class="mute">Each student got a random sample. Press ✓ next to a wrong answer to accept it for everyone.</p><div class="scroll"><table><tr><th>Task</th><th>Question</th><th>Answer</th><th>Correct</th><th>Wrong answers</th></tr>`;
+ rows.sort((a,b)=>a.ok/a.n-b.ok/b.n).forEach(r=>{const m=META.items[r.id];const pct=Math.round(r.ok/r.n*100);
+  h+=`<tr><td>${esc(m.x)}</td><td style="white-space:pre-wrap">${esc(m.q)}<div class="tag">seen by ${r.n}</div></td><td>${esc(m.a)}</td><td>${bar(pct)}</td><td>${[...r.w.values()].sort((a,b)=>b.n-a.n).map(w=>`<span class="wr">${esc(w.text)} <span class="tag">×${w.n}</span><button class="sec" data-w="${w.gid}">✓</button></span>`).join("")}</td></tr>`});
+ h+=`</table></div></div>`;
+ $("out").innerHTML=h;
+ document.querySelectorAll("button[data-w]").forEach(b=>b.onclick=()=>{const w=wl[+b.dataset.w];ov.add(w.id+"|"+w.key);render()});
+ $("csv").onclick=()=>{const rowsC=[["Name","Group","Score","Max","Writing","Violations","Locked","Warnings"]].concat(st.map(s=>{const f=s.p.f||{vi:[]};return[s.p.n,s.p.g,s.total,s.max,s.p.e?s.p.e.s.reduce((a,b)=>a+b,0):"",f.vi.length,f.lk?"yes":"",f.wa||0]}));const t="\ufeff"+rowsC.map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(",")).join("\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv;charset=utf-8"}));a.download="results.csv";document.body.appendChild(a);a.click();a.remove()};
+}
+function b64u(t){return btoa(t).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}
+$("tgb").onclick=()=>{const t=$("tgt").value.trim(),c=$("tgc").value.trim(),u=$("tgu").value.trim().split("#")[0];if(!t||!c||!u){$("tgo").textContent="Fill in all three fields.";return}$("tgo").innerHTML="<b>Student link:</b><br><textarea class='ti' readonly style='min-height:70px;margin-top:4px'>"+esc(u+"#tg="+b64u(t+"|"+c))+"</textarea>"};
+$("tgx").onclick=async()=>{const t=$("tgt").value.trim(),c=$("tgc").value.trim();$("tgo").textContent="Sending...";try{const r=await fetch("https://api.telegram.org/bot"+t+"/sendMessage",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({chat_id:c,text:"✅ Test message: auto-send works."})});const j=await r.json();$("tgo").textContent=j.ok?"✓ Sent. Check your Telegram.":"✗ Telegram says: "+(j.description||"error")}catch(e){$("tgo").textContent="✗ Could not reach Telegram."}};
+$("an").onclick=analyze;$("cl").onclick=()=>{$("inp").value="";$("out").innerHTML="";$("msg").textContent="";raw=[]};
+</script><script>
+(function(){
+const API="https://script.google.com/macros/s/AKfycbyw8EyNi4TcELuKEHE_ukT24rHHNE7t6njHflDOqtRW5zgOavEwn7yRPMLs7AjWj5P6/exec";
+const TEST="preint_lc1";let timer=null,codes=[],pin="";
+const E=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ago=ms=>{const s=Math.round(ms/1000);return s<60?s+"s":Math.round(s/60)+" min"};
+const tm=t=>t?new Date(t).toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"}):"";
+async function poll(){
+ try{const d=await fetch(API,{method:"POST",body:JSON.stringify({ai:"lclive",pin:pin,test:TEST,hours:+document.getElementById("lvH").value})}).then(r=>r.json());
+  if(d.error){document.getElementById("lvMsg").textContent=d.error==="pin"?"❌ Wrong PIN":"❌ "+d.error;stop();return}
+  codes=d.codes||[];document.getElementById("lvLoad").disabled=!codes.length;
+  const L=d.sessions.map(s=>{let st,col,o;const quiet=d.now-(s.last||s.start);
+   if(s.status==="finished"){st="✅ Finished";col="var(--ok)";o=3}else if(s.status==="locked"){st="🔒 Locked";col="var(--bad)";o=0}
+   else if(quiet>70000){st="⚪ No signal "+ago(quiet);col="var(--mute)";o=1}else{st="🟢 Writing the test";col="var(--ink)";o=2}
+   return Object.assign({},s,{st,col,o})}).sort((a,b)=>a.o-b.o||(b.viol.length-a.viol.length)||String(a.n).localeCompare(b.n));
+  const c=k=>L.filter(x=>x.st.startsWith(k)).length;
+  document.getElementById("lvSum").innerHTML=[["👥",L.length,"students"],["🟢",c("🟢"),"writing"],["⚪",c("⚪"),"no signal"],["✅",c("✅"),"finished"],["🔒",c("🔒"),"locked"],["⚠",L.filter(x=>x.viol.length).length,"with violations"]].map(([e,n,t])=>'<span class="pill">'+e+" <b>"+n+"</b> "+t+"</span>").join("");
+  document.getElementById("lvTab").innerHTML=L.length?'<table style="width:100%;border-collapse:collapse;font-size:14px"><tr style="text-align:left;color:var(--mute)"><th style="padding:6px">Student</th><th>Group</th><th>Status</th><th>Violations</th><th>Score</th><th>Writing</th><th>Started</th></tr>'+
+   L.map(x=>'<tr style="border-top:1px solid var(--line)'+(x.viol.length?';background:color-mix(in srgb,var(--bad) 8%,transparent)':'')+'"><td style="padding:8px 6px"><b>'+E(x.n)+'</b>'+(x.att>1?' <span class="mute">(attempt '+E(x.att)+')</span>':'')+'</td><td>'+E(x.g)+'</td><td style="color:'+x.col+';font-weight:700">'+E(x.st)+'</td><td>'+(x.viol.length?'<b style="color:var(--bad)">⚠ '+x.viol.length+'</b> <span class="mute">'+E(x.viol.join(", "))+'</span>':'<span class="mute">–</span>')+'</td><td>'+(x.tot!=null?'<b>'+E(x.tot)+' / '+E(x.max)+'</b>':'')+'</td><td>'+(x.w!==""&&x.w!=null?E(x.w)+' / 25':'')+'</td><td class="mute">'+tm(x.start)+'</td></tr>').join("")+'</table>':'<p class="mute">Nobody has started yet. Students appear here the moment they press Start.</p>';
+  document.getElementById("lvMsg").textContent="Updated "+new Date().toLocaleTimeString()+" · refreshes every 10 seconds";
+ }catch(e){document.getElementById("lvMsg").textContent="⚠ No connection – trying again…"}}
+function stop(){clearInterval(timer);timer=null;document.getElementById("lvGo").textContent="▶ Start watching"}
+document.getElementById("lvGo").onclick=()=>{if(timer){stop();return}pin=document.getElementById("lvPin").value.trim();if(!pin){document.getElementById("lvPin").focus();return}
+ document.getElementById("lvGo").textContent="⏸ Stop";document.getElementById("lvMsg").textContent="⏳ Loading…";poll();timer=setInterval(poll,10000)};
+document.getElementById("lvH").onchange=()=>{if(timer)poll()};
+document.getElementById("lvLoad").onclick=()=>{const inp=document.getElementById("inp");inp.value=codes.join("\n");inp.dispatchEvent(new Event("input"));document.getElementById("an").click();inp.scrollIntoView({behavior:"smooth"})};
+})();</script></body></html>
